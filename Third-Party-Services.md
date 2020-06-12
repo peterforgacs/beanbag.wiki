@@ -9,3 +9,11 @@
 # CI / CD
 
 [CircleCI](https://app.circleci.com/)
+
+# Code coverage
+
+[Code Cov](https://codecov.io/)
+
+# Media assets
+
+[Cloudinary](https://cloudinary.com/)

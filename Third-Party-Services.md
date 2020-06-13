@@ -14,6 +14,8 @@
 
 [Code Cov](https://codecov.io/)
 
+The repository token must saved in CircleCI as a project environment variable.
+
 # Media assets
 
 [Cloudinary](https://cloudinary.com/)

@@ -14,7 +14,8 @@
 
 [Code Cov](https://codecov.io/)
 
-The repository token must saved in CircleCI as a project environment variable.
+- GitHub integration must be installed
+- The repository token must be saved in CircleCI as a project environment variable.
 
 # Media assets
 
